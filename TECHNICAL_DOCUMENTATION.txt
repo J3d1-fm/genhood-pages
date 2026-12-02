@@ -92,3 +92,9 @@ Version 0.1.11 - Chat backup disclosure for Bloghouse Rivals Android 1.5.22 (150
 - Rollback: revert the 0.1.11 commit and push main; previous published source is c4e73eb. Not while an Android build that backs up conversations is available in Google Play.
 - Local validation: git diff --check clean, tag balance checked, headless Chrome at 390 px renders the new section with the same layout as the published page (the headless capture clips the right edge on both, a capture artifact).
 - Remaining before publication: push main, confirm the GitHub Pages build, read back https://genhood.com/privacy.html against the local file, then submit the five pending Google Play declarations with release 150.
+
+Version 0.1.12 - GameAnalytics and Meta for the Bloghouse Rivals publisher build 1.5.22 (153) (2026-12-02)
+- privacy.html only; no layout, script or dependency changes. Prepared on branch privacy/publisher-153 (8b26d60), Meta wording rewritten on 2026-12-02 after Filipp's decision on board item bloghouse-rivals-publisher153-meta.
+- Source of the statements: Bloghouse publisher/main, Assets/Publisher/Scripts/PublisherLayer.cs: GameAnalytics starts at launch; on Android Meta FB.Init runs at launch when metaOnAndroid is set, with automatic app events and advertising-ID collection on and ActivateApp on every resume. It does not wait for the UMP answer.
+- Rollback: revert the 0.1.12 merge and push main; previous published source is fb9d72d (0.1.11). Not while the publisher build with Meta and GameAnalytics is available in Google Play.
+- The Google Play Data safety form for the publisher build must list device or other IDs shared with Meta for advertising and analytics data collected by GameAnalytics.

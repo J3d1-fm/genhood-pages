@@ -1,10 +1,10 @@
 # Changelog
 
-## 0.1.12 - 2026-12-01
+## 0.1.12 - 2026-12-02
 
 - Privacy policy: added GameAnalytics as a gameplay-analytics recipient from version 1.5.22 (progression, gameplay events, verified purchases, crash reports, a random install identifier, app and device information) and listed it among the partners.
-- Privacy policy: the Meta component is no longer described as switched off. In builds distributed for advertising tests from version 1.5.22 it reports the first launch and later app opens with the advertising ID, follows the same consent and US opt-out answer as the ads, and Meta is listed among the partners and in the sharing paragraph.
-- Draft: not to be published until the Android build that starts Meta and GameAnalytics is distributed, and until the code stops Meta on a consent refusal or withdrawal. Rollback: revert this commit to return to 0.1.11.
+- Privacy policy: the Meta component is no longer described as switched off. In builds distributed for advertising tests from version 1.5.22 it starts when the Game opens and reports the first launch and later app opens with the advertising ID; it does not follow the ads consent answer, and the player can delete or reset the advertising ID in Android settings. Meta is listed among the partners and in the sharing paragraph.
+- Filipp 2026-12-02: keep Meta in the publisher build, start it independently of the consent form, publish the policy. Rollback: revert this release on main to return to 0.1.11.
 
 ## 0.1.11 - 2026-11-24
 
