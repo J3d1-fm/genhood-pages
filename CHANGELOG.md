@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.15 - 2026-12-10
+
+- Privacy policy, wording only: in "Your answer before you play" the Firebase caveat is now its own sentence. In 0.1.14 the clause "unless it was already running in the build you updated from" sat after GameAnalytics, Meta and Firebase in one sentence and could be read as an exception for all three; it applies to Firebase alone, and the sentence now says why - Firebase keeps that setting on the device. No change of meaning anywhere else.
+
 ## 0.1.14 - 2026-12-10
 
 - Privacy policy: the Android build is now named by its Google Play version code, because build 151 and build 155 are both called version 1.5.22 and handle data differently - the intro explains the numbering, and every statement that was scoped to "builds distributed for advertising tests from version 1.5.22" now says "from build 155" (the question before play, the GameAnalytics and Meta data entries, both partner lines and the sharing paragraph).

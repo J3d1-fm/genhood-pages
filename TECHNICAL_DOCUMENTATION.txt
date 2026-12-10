@@ -120,3 +120,8 @@ Version 0.1.14 - Android builds named by version code: 151 and 155 (2026-12-10, 
 - Not changed, verified still true in 155: Google's UMP consent form, the privacy options row in the Game's settings and the ads paragraph that describes them (Assets/Scripts/ADS/RewardedAds.cs at 9f9225a63 keeps ConsentInformation.Update, CanRequestAds and ShowPrivacyOptionsForm).
 - Also unchanged and still relevant: the Google Play Data safety form must now declare the advertising ID shared with Meta and the analytics collected by GameAnalytics for the production release, not only for a test build.
 - Rollback: revert the 0.1.14 commit; published source returns to 7633d9b (0.1.13), whose "no such screen" sentence is only true while build 151 is the published one.
+
+Version 0.1.15 - The Firebase caveat reads as one exception, not three (2026-12-10, published)
+- privacy.html, VERSION.txt, CHANGELOG.md only; branch privacy/consent-wording-0115, main fast-forwarded onto it. Wording, no new facts.
+- Why: in 0.1.14 "Until you agree, GameAnalytics and Meta are not started at all and Firebase measurement is switched off, unless it was already running in the build you updated from" put three partners and one exception in a single sentence, so the exception could be read as covering GameAnalytics and Meta too. Those two are never started before the answer - the exception is Firebase's alone.
+- Rollback: revert the 0.1.15 commit; published source returns to 05d7fcc (0.1.14).
