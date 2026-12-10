@@ -2,10 +2,11 @@
 
 ## 0.1.13 - 2026-12-10
 
-- Privacy policy: new section "Your answer before you play" — the Game asks about analytics, install measurement and ads at first launch, sends nothing until the player answers, starts only on agreement and does not start without it; the answer can be withdrawn later in the privacy options.
-- Privacy policy: the Meta install and app-open measurement now starts after the player agrees and stops when the answer is withdrawn, in the data section and in the advertising section; the sentence that it ignores the consent answer is gone.
+- Privacy policy: new section "Your answer before you play" — the Game asks about analytics, install measurement and ads at first launch, sends nothing until the player answers, starts only on agreement and does not start without it; consent is withdrawn by email to ceo@genhood.com (no in-game switch).
+- Privacy policy: the Meta install and app-open measurement now starts after the player agrees; withdrawal is by email, in the data section and in the advertising section; the sentence that it ignores the consent answer is gone.
 - Filipp 2026-12-10: keep Meta, but consent is a gate, not an option — "if the player agrees the trackers turn on, if not, no play" (board item genhood-site-bloghouse-153-publisher-privacy, option a).
-- Not published: the text describes the consent gate that the Android build does not have yet. Publish together with the build that has it (155 or later). Rollback: revert this commit to return to 0.1.12.
+- Filipp 2026-12-10: "отзыв согласия по обращению на почту, не нужно себе геморрой делать" — withdrawal by email, no settings switch.
+- Not published: the consent gate is in the game's publisher/main 929b999ca (screen before play; Firebase, GameAnalytics and Meta only after "I agree"). Publish together with the Android build made from it (155). Rollback: revert these commits to return to 0.1.12.
 
 ## 0.1.12 - 2026-12-02
 
