@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.13 - 2026-12-10
+
+- Privacy policy: new section "Your answer before you play" — the Game asks about analytics, install measurement and ads at first launch, sends nothing until the player answers, starts only on agreement and does not start without it; the answer can be withdrawn later in the privacy options.
+- Privacy policy: the Meta install and app-open measurement now starts after the player agrees and stops when the answer is withdrawn, in the data section and in the advertising section; the sentence that it ignores the consent answer is gone.
+- Filipp 2026-12-10: keep Meta, but consent is a gate, not an option — "if the player agrees the trackers turn on, if not, no play" (board item genhood-site-bloghouse-153-publisher-privacy, option a).
+- Not published: the text describes the consent gate that the Android build does not have yet. Publish together with the build that has it (155 or later). Rollback: revert this commit to return to 0.1.12.
+
 ## 0.1.12 - 2026-12-02
 
 - Privacy policy: added GameAnalytics as a gameplay-analytics recipient from version 1.5.22 (progression, gameplay events, verified purchases, crash reports, a random install identifier, app and device information) and listed it among the partners.

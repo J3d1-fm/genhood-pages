@@ -98,3 +98,11 @@ Version 0.1.12 - GameAnalytics and Meta for the Bloghouse Rivals publisher build
 - Source of the statements: Bloghouse publisher/main, Assets/Publisher/Scripts/PublisherLayer.cs: GameAnalytics starts at launch; on Android Meta FB.Init runs at launch when metaOnAndroid is set, with automatic app events and advertising-ID collection on and ActivateApp on every resume. It does not wait for the UMP answer.
 - Rollback: revert the 0.1.12 merge and push main; previous published source is fb9d72d (0.1.11). Not while the publisher build with Meta and GameAnalytics is available in Google Play.
 - The Google Play Data safety form for the publisher build must list device or other IDs shared with Meta for advertising and analytics data collected by GameAnalytics.
+
+Version 0.1.13 - Consent gate for the Bloghouse Rivals publisher build (2026-12-10, prepared, not published)
+- privacy.html only; no layout, script or dependency changes. Prepared on branch privacy/consent-gate-0113, not pushed.
+- Source of the statements: Filipp's answer on board item genhood-site-bloghouse-153-publisher-privacy (option a, 2026-12-10): Meta stays, but consent is a gate - the trackers start only when the player agrees and the Game does not start without that answer.
+- Changed: a new "Your answer before you play" section; the Meta install and app-open measurement is described as starting after the player's agreement and stopping on withdrawal, in both the data list and the advertising section; the claim that Meta ignores the consent answer is removed; the page date is 10 December 2026.
+- Blocking before publication: the Android build still starts Meta at launch (publisher/main, Assets/Publisher/Scripts/PublisherLayer.cs). The consent wiring is being written in a parallel Claude session on a publisher branch. Publishing this text before that build reaches players would describe behaviour the Game does not have, so the published 0.1.12 page stays until then.
+- Remaining before publication: read the shipped build's consent flow (does the form appear outside the EEA, UK and Switzerland, does withdrawal stop GameAnalytics and Firebase too), correct the wording to match it, push main, confirm the GitHub Pages build and read back https://genhood.com/privacy.html against the local file.
+- Rollback: revert the 0.1.13 commit; published source stays 75e0acb (0.1.12).
