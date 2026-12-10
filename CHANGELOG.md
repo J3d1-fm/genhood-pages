@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.14 - 2026-12-10
+
+- Privacy policy: the Android build is now named by its Google Play version code, because build 151 and build 155 are both called version 1.5.22 and handle data differently - the intro explains the numbering, and every statement that was scoped to "builds distributed for advertising tests from version 1.5.22" now says "from build 155" (the question before play, the GameAnalytics and Meta data entries, both partner lines and the sharing paragraph).
+- Privacy policy: removed "The version published on Google Play shows no such screen" - build 155 goes to production in the United States and the other released countries, so the screen before play is what Google Play delivers. The replacement paragraph describes build 151 instead: no GameAnalytics, no Meta measurement, Firebase Analytics with the Game, and it stays on a player's phone until the update arrives.
+- Privacy policy: the question before play is described as asked of every player wherever they live (PublisherConsent.Required has no region test), asked once because the answer is kept on the device, and asked again if the list of partners or what they collect changes.
+- Privacy policy: the promise about Firebase is limited to what build 155 can keep - it ships with measurement switched off and turns it on after "I agree", "unless it was already running in the build you updated from", because a device that ran build 151 has Firebase's own stored setting from that build.
+- Privacy policy: the US "sale or sharing" opt-out now says what each control reaches - the privacy options in the Game's settings cover Google's advertising, while Meta's measurement stops only by withdrawing the consent given before play, with deleting the advertising ID as the way to keep it from being passed.
+- Codex 2026-12-10 (handoff sig-20261210T140758-b5b05a): build 155 goes to production, not to an advertising test, and consent is required of every player before the three SDKs. Rollback: revert this commit to return to 0.1.13.
+
 ## 0.1.13 - 2026-12-10
 
 - Privacy policy: new section "Your answer before you play" — in the builds distributed for advertising tests the Game asks before play whether game and device data may go to GameAnalytics, Firebase and Meta, those three receive nothing until the player answers, the Game starts only on agreement and does not start without it, and the Google Play version shows no such screen; consent is withdrawn by email to ceo@genhood.com (no in-game switch).
