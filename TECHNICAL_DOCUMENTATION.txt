@@ -125,3 +125,10 @@ Version 0.1.15 - The Firebase caveat reads as one exception, not three (2026-12-
 - privacy.html, VERSION.txt, CHANGELOG.md only; branch privacy/consent-wording-0115, main fast-forwarded onto it. Wording, no new facts.
 - Why: in 0.1.14 "Until you agree, GameAnalytics and Meta are not started at all and Firebase measurement is switched off, unless it was already running in the build you updated from" put three partners and one exception in a single sentence, so the exception could be read as covering GameAnalytics and Meta too. Those two are never started before the answer - the exception is Firebase's alone.
 - Rollback: revert the 0.1.15 commit; published source returns to 05d7fcc (0.1.14).
+
+Version 0.1.16 - Android build 157 replaces 151; the Firebase caveat is gone (2026-12-13)
+- privacy.html, VERSION.txt, CHANGELOG.md, this file; branch claude/privacy-157. Wording follows the build, no new partners or data.
+- Why: Codex handoff sig-20261213T072348-8a8582. Builds 155 and 156 never reached production; Android 1.5.22 (157) does. In 157 ConsentHoldProvider (initOrder 101, above FirebaseInitProvider 100) writes measurement_enabled=false into com.google.android.gms.measurement.prefs before Firebase starts, and FirebaseAnalyticsManager.KeepCollectionOff repeats it through the SDK, so the 0.1.14 caveat ("unless the Game was already measuring in the build you updated from") no longer describes the build.
+- Verified: game repo outputs/release-157/emulator-run/REPORT.md (clean install) and outputs/release-157/android/upgrade/result.txt (151 -> 157 on Google-signed APKs, PASS).
+- Rollback: revert the 0.1.16 commit; published source returns to b1662fe (0.1.15).
+

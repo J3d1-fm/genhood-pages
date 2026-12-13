@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.16 - 2026-12-13
+
+- Privacy policy: the build that replaces 151 on Google Play is now build 157, not 155. Builds 155 and 156 were never published: 155 lost "I agree" under a waiting tutorial step, 156 let Firebase log app_update before the answer on phones updating from 151. Every "build 155" now says "build 157", and the paragraph about the old build reads "Builds published before 157 show no such screen".
+- Privacy policy: the Firebase caveat is gone. Build 157 writes Firebase's stored measurement setting off before Firebase starts, so a phone updating from 151 measures nothing before the answer either. The sentence now says Firebase measurement is switched off as well, including after an update from a build that was already measuring.
+- Checked against Android 1.5.22 (157), game repo claude/release-157 @ 2a45e4c15: clean install on the emulator (no Firebase, GameAnalytics or Meta event before "I agree") and Codex's update 151 -> 157 on Google-signed APKs (no analytics event before the choice, after a refusal or before the next choice). Rollback: revert this release on main to return to 0.1.15.
+
 ## 0.1.15 - 2026-12-10
 
 - Privacy policy, wording only: in "Your answer before you play" the Firebase caveat is now its own sentence. In 0.1.14 the clause "unless it was already running in the build you updated from" sat after GameAnalytics, Meta and Firebase in one sentence and could be read as an exception for all three; it applies to Firebase alone, and the sentence now says why - Firebase keeps that setting on the device. No change of meaning anywhere else.
